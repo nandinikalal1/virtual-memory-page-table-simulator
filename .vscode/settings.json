@@ -1,0 +1,7 @@
+{
+    "java.project.sourcePaths": [
+        "vm"
+    ],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": []
+}
