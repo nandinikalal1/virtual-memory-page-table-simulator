@@ -1,0 +1,10 @@
+# Ignore compiled classes
+*.class
+
+# Ignore bin & build folders
+/bin/
+/build/
+/out/
+
+# Ignore macOS files
+.DS_Store
